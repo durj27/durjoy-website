@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home - Durjoy Sanyal</title>
+  <!-- External stylesheet linked to the home page -->
+  <link rel="stylesheet" href="styles/index.css" />
+
+  <!-- ===== Embedded styles for the Home page ===== -->
+  <style>
+    /* REQUIRED: an ID selector applied to a text element (the name) */
+    #intro-name { color: #ffffff; font-size: 3rem; margin-bottom: 6px; }
+
+    /* REQUIRED: an id selector that applies to a <font> tag */
+    #focus { color: #1abc9c; font-weight: bold; }
+
+    /* REQUIRED: a style that formats a text heading */
+    .about-heading {
+      color: #0f1b2d;
+      border-left: 5px solid #1abc9c;
+      padding-left: 12px;
+      margin-top: 24px;
+    }
+
+    /* Full-width banner with background photo */
+    .banner {
+      background: linear-gradient(rgba(15, 27, 45, 0.78), rgba(15, 27, 45, 0.86)),
+        url("images/banner.jpg") center center / cover no-repeat;
+      color: #fff;
+      text-align: center;
+      padding: 120px 20px;
+    }
+    .banner-content h1 { color: #fff; font-size: 3rem; margin-bottom: 14px; }
+
+    /* REQUIRED: a CONTEXTUAL style (paragraph inside the banner only) */
+    .banner-content p {
+      color: #e8edf2;
+      font-size: 1.2rem;
+      max-width: 640px;
+      margin: 0 auto 26px;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- ===== Header / Navigation ===== -->
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">Durjoy<span>.</span></a>
+      <nav class="navbar">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="hometown.html" class="nav-link">Home Town</a>
+        <a href="activity.html" class="nav-link">Activity</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== Banner (full-width background photo) ===== -->
+  <section class="banner">
+    <div class="banner-content container">
+      <h1 id="intro-name">Welcome to My Personal Website</h1>
+      <p>
+        I'm <font id="focus">Durjoy Sanyal</font> - an IT student at UTS, aspiring
+        cyber security white-hat, football fan, and eFootball gamer.
+      </p>
+      <div>
+        <a href="#about" class="btn btn-primary">About Me</a>
+        <a href="#contact" class="btn btn-outline">Contact</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Highlights strip ===== -->
+  <section class="highlights">
+    <div class="container">
+      <div class="highlight"><h3>5.00</h3><p>SSC GPA</p></div>
+      <div class="highlight"><h3>5.00</h3><p>HSC GPA</p></div>
+      <div class="highlight"><h3>2026</h3><p>Started at UTS</p></div>
+      <div class="highlight"><h3>White Hat</h3><p>My Path</p></div>
+    </div>
+  </section>
+
+  <!-- ===== About ===== -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <div style="max-width: 830px; margin: 0 auto;">
+        <img src="images/my_profile.jpg" alt="Photo of Durjoy Sanyal" style="width: 200px; border-radius: 12px; box-shadow: 0 6px 18px rgba(0,0,0,0.18); display: block; margin: 0 auto 24px;" />
+        <h2 class="about-heading">Introduction</h2>
+        <p>
+          Hi, my name is <strong>Durjoy Sanyal</strong>, and I am an
+          <strong>Information Technology</strong> student at the
+          <strong>University of Technology Sydney (UTS)</strong>. I am currently in
+          my first semester (2026), and I plan to <strong>major in Cyber
+          Security</strong>. Ever since I was young, I have been fascinated by
+          computers and the internet, and that curiosity has grown into a real
+          passion for technology. I especially love learning about
+          <strong>ethical (white-hat) hacking</strong> and how to protect people,
+          companies, and systems from online threats. For me, technology is not just
+          a subject I study - it is something I genuinely enjoy exploring every day.
+        </p>
+
+        <h2 class="about-heading">Academic Background</h2>
+        <p>
+          I completed my <strong>SSC in 2022</strong> from
+          <strong>Bindubashini Govt. Boys' High School</strong>, scoring a perfect
+          <strong>GPA of 5.00</strong>. I then finished my <strong>HSC in
+          2024</strong> from <strong>Major General Mahmudul Hasan Adarsha
+          College</strong>, again achieving a <strong>GPA of 5.00</strong>.
+          Throughout school and college I performed especially well in science and
+          computing subjects, which gave me a strong foundation for my studies
+          today. That background, together with my love of problem-solving, is what
+          led me to study IT at UTS and to aim for a career in cyber security.
+        </p>
+
+        <h2 class="about-heading">Interests &amp; Hobbies</h2>
+        <p>
+          Outside of my studies, my biggest interest is
+          <strong>cyber security</strong> - I spend a lot of my free time learning
+          about networks, Linux, and white-hat hacking. I am also a huge
+          <strong>football</strong> fan; my favourite team is Brazil and my
+          favourite player is Neymar Jr. One of my favourite hobbies is playing
+          <strong>eFootball</strong> online with my friends, where I have built a
+          strong team over time. I also love <strong>travelling</strong> and
+          discovering new places with the people I care about.
+        </p>
+
+        <h2 class="about-heading">My Goal</h2>
+        <p>
+          My main goal is to become a skilled <strong>ethical hacker and cyber
+          security specialist</strong>. I want to use my skills to help
+          organisations and everyday people stay safe online by finding and fixing
+          weaknesses before attackers can use them. To get there, I am working hard
+          on my networking, Linux, and programming skills, and I am excited to keep
+          growing throughout my degree at UTS and beyond.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Education ===== -->
+  <section id="education" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Education</h2>
+      <p class="text-center" style="max-width: 820px; margin: 0 auto 32px;">
+        My education has taken me from a respected high school and college in
+        Tangail, Bangladesh, all the way to university in Australia - with a perfect
+        <strong>GPA 5.00</strong> in both SSC and HSC.
+      </p>
+      <div class="card-row">
+        <div class="card">
+          <a href="https://www.bindubasiniboys.pro.bd/" target="_blank">
+            <img src="images/school_hs.jpg" alt="Bindubashini Govt. Boys' High School" />
+          </a>
+          <div class="card-body">
+            <h3 style="color: #0f1b2d;">Bindubashini Govt. Boys' High School</h3>
+            <p>SSC 2022 &middot; GPA 5.00</p>
+          </div>
+        </div>
+        <div class="card">
+          <a href="https://mgmhac.edu.bd/" target="_blank">
+            <img src="images/school_college.jpg" alt="Maj. Gen. Mahmudul Hasan Adarsha College" />
+          </a>
+          <div class="card-body">
+            <h3 style="color: #0f1b2d;">Maj. Gen. Mahmudul Hasan Adarsha College</h3>
+            <p>HSC 2024 &middot; GPA 5.00</p>
+          </div>
+        </div>
+        <div class="card">
+          <a href="https://www.uts.edu.au/" target="_blank">
+            <img src="images/school_uts.jpg" alt="University of Technology Sydney" />
+          </a>
+          <div class="card-body">
+            <h3 style="color: #0f1b2d;">University of Technology Sydney</h3>
+            <p>Bachelor of IT &middot; 1st Semester 2026</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Skills ===== -->
+  <section id="skills" class="section">
+    <div class="container">
+      <h2 class="section-title">My Skills</h2>
+      <p class="text-center" style="max-width: 820px; margin: 0 auto 32px;">
+        As a future cyber security professional, I am building a strong mix of
+        technical and personal skills. These are the main areas I am learning and
+        improving every day.
+      </p>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Cyber Security</h3>
+          <p>
+            The core of what I want to do - learning how networks work, how systems
+            are attacked, and how to defend them as a white-hat hacker.
+          </p>
+          <div class="skill-tags">
+            <span class="skill-tag">Networking Basics</span>
+            <span class="skill-tag">Linux</span>
+            <span class="skill-tag">Ethical Hacking</span>
+            <span class="skill-tag">Web Security</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>Programming</h3>
+          <p>
+            Coding helps me build tools and understand how software works. I am most
+            comfortable with Python and web languages, and always improving.
+          </p>
+          <div class="skill-tags">
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">HTML &amp; CSS</span>
+            <span class="skill-tag">C</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <h3>Soft Skills</h3>
+          <p>
+            Technical skills are not enough on their own. I also work on the people
+            skills that help me solve problems and work well in a team.
+          </p>
+          <div class="skill-tags">
+            <span class="skill-tag">Problem Solving</span>
+            <span class="skill-tag">Teamwork</span>
+            <span class="skill-tag">Fast Learner</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Get In Touch</h2>
+      <p class="text-center" style="max-width: 820px; margin: 0 auto 32px;">
+        I am always happy to connect and talk about technology, cyber security, and
+        football. Feel free to reach out through any of the details below.
+      </p>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3 style="color: #0f1b2d;">Contact Details</h3>
+          <ul>
+            <li><strong>Name:</strong> Durjoy Sanyal</li>
+            <li><strong>Student ID:</strong> 14800407</li>
+            <li>
+              <strong>Email:</strong>
+              <a href="mailto:Durjoy.Sanyal@student.uts.edu.au" class="email-link"
+                >Durjoy.Sanyal@student.uts.edu.au</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div class="contact-card">
+          <h3 style="color: #0f1b2d;">Location</h3>
+          <ul>
+            <li><strong>From:</strong> Tangail, Bangladesh</li>
+            <li><strong>Studying at:</strong> UTS, Sydney, Australia</li>
+          </ul>
+          <p style="margin-bottom: 0;">
+            Feel free to email me - I am always happy to connect and learn.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h4>Durjoy Sanyal</h4>
+        <p>
+          IT student at UTS and aspiring cyber security white-hat. Football fan,
+          eFootball gamer, and proud of my home town Tangail.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="hometown.html">Home Town</a></li>
+          <li><a href="activity.html">Activity</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li>
+            <a href="mailto:Durjoy.Sanyal@student.uts.edu.au"
+              >Durjoy.Sanyal@student.uts.edu.au</a
+            >
+          </li>
+          <li>Student ID: 14800407</li>
+          <li>From: Tangail, Bangladesh</li>
+          <li>Study: UTS, Sydney, Australia</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Follow Me</h4>
+        <ul>
+          <li><a href="https://www.facebook.com/share/1Jc78CWsHu/" target="_blank">Facebook</a></li>
+          <li><a href="#" target="_blank">LinkedIn</a></li>
+          <li><a href="#" target="_blank">GitHub</a></li>
+          <li><a href="#" target="_blank">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p style="margin: 0;">&copy; 2026 Durjoy Sanyal. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

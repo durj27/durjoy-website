@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Favourite Activity - eFootball</title>
+  <!-- External stylesheet kept for the shared header, footer and layout -->
+  <link rel="stylesheet" href="styles/index.css" />
+
+  <!-- ===== This page also defines its OWN embedded CSS styles ===== -->
+  <style>
+    /* REQUIRED: one selector for TWO OR MORE tags (grouped selector) */
+    h2, h3 {
+      font-family: "Segoe UI", Arial, sans-serif;
+      color: #00e676;
+    }
+
+    /* Dark page wrapper for the modern game look */
+    .efb-wrap { background: #0a0f12; }
+
+    /* Hero */
+    .efb-hero {
+      background:
+        linear-gradient(rgba(4, 8, 10, 0.74), rgba(4, 8, 10, 0.9)),
+        url("images/efootball1.jpg") center center / cover no-repeat;
+      color: #fff;
+      text-align: center;
+      padding: 95px 20px;
+      border-bottom: 4px solid #00e676;
+    }
+    .efb-hero h1 {
+      color: #fff;
+      font-size: 3.6rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+      text-shadow: 0 0 18px rgba(0, 230, 118, 0.8), 0 0 36px rgba(255, 45, 149, 0.5);
+    }
+    .efb-hero h1 span { color: #00e676; }
+    .efb-hero p { color: #eafff6; max-width: 720px; margin: 0 auto 26px; font-size: 1.15rem; }
+    .efb-hero .pill {
+      display: inline-block;
+      background: linear-gradient(90deg, #ff2d95, #00e676);
+      color: #04110a;
+      font-weight: bold;
+      padding: 6px 18px;
+      border-radius: 20px;
+      letter-spacing: 1px;
+      margin-bottom: 18px;
+      text-transform: uppercase;
+      font-size: 0.85rem;
+    }
+
+    /* Stats strip */
+    .efb-stats {
+      display: flex; justify-content: center; gap: 40px; flex-wrap: wrap;
+      background: #06120c; padding: 26px 20px; border-bottom: 1px solid #16241b;
+    }
+    .efb-stat { text-align: center; color: #fff; }
+    .efb-stat strong { display: block; font-size: 1.6rem; color: #00e676; }
+
+    /* Sections on dark background */
+    .efb-section { padding: 55px 20px; color: #e8f5e9; }
+    .efb-section .container { max-width: 1200px; }
+    .efb-heading { text-align: center; font-size: 2rem; color: #fff; margin-bottom: 30px; }
+    .efb-heading span { color: #00e676; }
+
+    /* REQUIRED: a selector for a CLASS */
+    .feature {
+      background: #10181d;
+      border: 1px solid #1c2a22;
+      border-left: 5px solid #00e676;
+      border-radius: 10px;
+      padding: 22px 26px;
+      margin-bottom: 22px;
+    }
+    .feature p { color: #d7e6dd; margin-bottom: 0; }
+
+    .benefits { list-style: none; padding: 0; margin: 0; }
+    .benefits li {
+      padding: 12px 0 12px 30px;
+      position: relative;
+      border-bottom: 1px solid #1c2a22;
+      color: #d7e6dd;
+    }
+    .benefits li:last-child { border-bottom: none; }
+    .benefits li::before { content: "\25B6"; color: #00e676; position: absolute; left: 4px; }
+
+    /* REQUIRED: a CONTEXTUAL style (img inside the game gallery only) */
+    .game-gallery img {
+      border: 2px solid #00e676;
+      border-radius: 12px;
+      box-shadow: 0 0 18px rgba(0, 230, 118, 0.35);
+    }
+    .game-gallery img:hover { box-shadow: 0 0 30px rgba(255, 45, 149, 0.65); }
+
+    /* Cards for my other favourite things */
+    .extra-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .extra-card {
+      background: #10181d;
+      border: 1px solid #1c2a22;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    .extra-card img { width: 100%; height: 190px; object-fit: cover; display: block; }
+    .extra-body { padding: 18px; }
+    .extra-body h3 { margin-top: 0; }
+    .extra-body p { color: #d7e6dd; margin-bottom: 0; font-size: 0.96rem; }
+    @media (max-width: 760px) { .extra-grid { grid-template-columns: 1fr; } }
+
+    /* REQUIRED: a HOVER style applied to an <a> tag */
+    .ref-link {
+      display: inline-block;
+      background: #00e676;
+      color: #04110a;
+      font-weight: bold;
+      text-decoration: none;
+      padding: 12px 26px;
+      border-radius: 30px;
+      margin: 6px;
+      transition: all 0.25s ease;
+    }
+    .ref-link:hover { background: #fff; transform: translateY(-3px); }
+
+    @media (max-width: 560px) { .efb-hero h1 { font-size: 2.3rem; } }
+  </style>
+</head>
+
+<body>
+  <!-- ===== Header / Navigation ===== -->
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">Durjoy<span>.</span></a>
+      <nav class="navbar">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="hometown.html" class="nav-link">Home Town</a>
+        <a href="activity.html" class="nav-link">Activity</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="efb-wrap">
+    <!-- ===== Hero ===== -->
+    <section class="efb-hero">
+      <span class="pill">eFootball 2026</span>
+      <h1>Playing <span>eFootball</span></h1>
+      <p style="font-style: italic;">
+        My favourite activity - realistic football matches, my favourite teams and
+        stars, and competing online with friends.
+      </p>
+      <a class="ref-link" href="https://www.konami.com/efootball/" target="_blank">Official eFootball Site</a>
+      <a class="ref-link" href="https://en.wikipedia.org/wiki/EFootball" target="_blank">Wikipedia</a>
+    </section>
+
+    <!-- ===== Stats strip ===== -->
+    <section class="efb-stats">
+      <div class="efb-stat"><strong>Free</strong>to play</div>
+      <div class="efb-stat"><strong>Konami</strong>developer</div>
+      <div class="efb-stat"><strong>Online</strong>vs friends</div>
+      <div class="efb-stat"><strong>Brazil</strong>my team</div>
+    </section>
+
+    <!-- ===== Intro ===== -->
+    <section class="efb-section">
+      <div class="container">
+        <h2 class="efb-heading">What is <span>eFootball</span>?</h2>
+        <p style="text-align: center; max-width: 760px; margin: 0 auto;">
+          eFootball is a free football video game made by Konami - the new version
+          of the popular PES series. It lets me play realistic football matches on
+          my screen, choosing real clubs and players, and compete with people all
+          over the world.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== Why I love it ===== -->
+    <section class="efb-section" style="padding-top: 0;">
+      <div class="container">
+        <div class="feature">
+          <h2>Why I Love eFootball</h2>
+          <p>
+            I am a huge football fan - my favourite team is <strong>Brazil</strong>
+            and my favourite player is <strong>Neymar Jr.</strong> eFootball lets me
+            play as the teams and stars I love and feel the excitement of real
+            matches. The best part is playing online with my friends. Every match is
+            different, and it never gets boring.
+          </p>
+        </div>
+
+        <div class="feature">
+          <h2>Advantages &amp; Benefits</h2>
+          <ul class="benefits">
+            <li>It improves <strong>strategic thinking</strong> - I plan attacks and defence.</li>
+            <li>It builds <strong>quick decision-making</strong> and fast reactions.</li>
+            <li>It helps me <strong>bond with friends</strong> when we play together.</li>
+            <li>It is a great way to <strong>relax</strong> and reduce stress after study.</li>
+            <li>It teaches <strong>patience and teamwork</strong>, just like real sport.</li>
+          </ul>
+        </div>
+
+        <div class="feature" style="border-left-color: #ff2d95;">
+          <h2 style="color: #ff2d95;">My Dream Squad</h2>
+          <p>
+            I have built a strong team over time. My squad uses a
+            <strong>4-3-1-2 formation</strong> with a <strong>Quick Counter</strong>
+            play style and a <strong>Collective Strength of 3106</strong>. It is
+            packed with legends like <strong>Lionel Messi</strong>,
+            <strong>Ronaldinho</strong>, <strong>Kak&aacute;</strong>, and
+            <strong>Steven Gerrard</strong> - and of course I love using
+            <strong>Brazil</strong>, my favourite national team.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Gallery ===== -->
+    <section class="efb-section" style="padding-top: 0;">
+      <div class="container">
+        <h2 class="efb-heading">My eFootball <span>Moments</span></h2>
+        <div class="gallery game-gallery">
+          <img src="images/efootball1.jpg" alt="eFootball 2026 cover art" />
+          <img src="images/efootball2.jpg" alt="eFootball star players artwork" />
+          <img src="images/efootball3.jpg" alt="My eFootball squad - 4-3-1-2, strength 3106" />
+          <img src="images/efootball4.jpg" alt="Ronaldinho 100-rated card in eFootball" />
+        </div>
+        <p style="text-align: center; color: #8fae9d; margin-top: 14px;">
+          From the eFootball 2026 cover to my own dream squad and a 100-rated
+          Ronaldinho card.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== More things I enjoy ===== -->
+    <section class="efb-section" style="padding-top: 0;">
+      <div class="container">
+        <h2 class="efb-heading">More Things I <span>Enjoy</span></h2>
+        <div class="extra-grid">
+          <div class="extra-card">
+            <a href="https://en.wikipedia.org/wiki/Cox%27s_Bazar" target="_blank">
+              <img src="images/activity_cox.jpg" alt="Cox's Bazar sea beach at dusk" />
+            </a>
+            <div class="extra-body">
+              <h3>Travelling - Cox's Bazar</h3>
+              <p>
+                Cox's Bazar, on the south-east coast of Bangladesh, has one of the
+                longest natural sea beaches in the world. I love travelling there
+                with friends to enjoy the sunset, the waves, and the sea air. (Click
+                the picture to learn more.)
+              </p>
+            </div>
+          </div>
+
+          <div class="extra-card">
+            <a href="https://en.wikipedia.org/wiki/Free_Fire_(video_game)" target="_blank">
+              <img src="images/activity_freefire.jpg" alt="Free Fire battle royale game" />
+            </a>
+            <div class="extra-body">
+              <h3>Free Fire</h3>
+              <p>
+                Free Fire is a popular free battle-royale mobile game by Garena,
+                where players land on an island and fight to be the last one
+                standing. I enjoy playing fast, exciting matches with my friends.
+              </p>
+            </div>
+          </div>
+
+          <div class="extra-card">
+            <a href="https://en.wikipedia.org/wiki/Security_hacker" target="_blank">
+              <img src="images/activity_hacker.jpg" alt="Hacking and computer security" />
+            </a>
+            <div class="extra-body">
+              <h3>Ethical Hacking</h3>
+              <p>
+                A security hacker explores and tests computer systems and networks.
+                I am interested in white-hat (ethical) hacking - using these skills
+                the right way to find weaknesses and help keep systems safe.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ===== Rich multi-column footer ===== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h4>Durjoy Sanyal</h4>
+        <p>
+          IT student at UTS and aspiring cyber security white-hat. Football fan,
+          eFootball gamer, and proud of my home town Tangail.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="hometown.html">Home Town</a></li>
+          <li><a href="activity.html">Activity</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li>
+            <a href="mailto:Durjoy.Sanyal@student.uts.edu.au"
+              >Durjoy.Sanyal@student.uts.edu.au</a
+            >
+          </li>
+          <li>Student ID: 14800407</li>
+          <li>From: Tangail, Bangladesh</li>
+          <li>Study: UTS, Sydney, Australia</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Follow Me</h4>
+        <ul>
+          <li><a href="https://www.facebook.com/share/1Jc78CWsHu/" target="_blank">Facebook</a></li>
+          <li><a href="#" target="_blank">LinkedIn</a></li>
+          <li><a href="#" target="_blank">GitHub</a></li>
+          <li><a href="#" target="_blank">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p style="margin: 0;">&copy; 2026 Durjoy Sanyal. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

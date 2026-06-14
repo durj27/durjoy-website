@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home Town - Tangail</title>
+  <!-- The same external stylesheet from the home page is applied here too -->
+  <link rel="stylesheet" href="styles/index.css" />
+
+  <!-- ===== Colourful modern styles for the Home Town page ===== -->
+  <style>
+    /* Hero banner */
+    .ht-hero {
+      background:
+        linear-gradient(rgba(15, 27, 45, 0.32), rgba(15, 27, 45, 0.42)),
+        url("images/tangail_hero.jpg") center center / cover no-repeat;
+      color: #fff;
+      text-align: center;
+      padding: 130px 20px;
+      min-height: 560px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+    }
+    .ht-hero h1, .ht-hero p {
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.9);
+    }
+    .ht-hero h1 { color: #fff; font-size: 3rem; letter-spacing: 3px; margin-bottom: 10px; }
+    .ht-hero p { color: #eafff6; max-width: 760px; margin: 0 auto; font-size: 1.15rem; }
+    .ht-hero .btn-map {
+      display: inline-block;
+      margin-top: 24px;
+      background: #ffd166;
+      color: #0f1b2d;
+      font-weight: bold;
+      text-decoration: none;
+      padding: 12px 26px;
+      border-radius: 30px;
+      transition: all 0.25s ease;
+    }
+    .ht-hero .btn-map:hover { background: #fff; transform: translateY(-2px); }
+
+    /* Intro / history band */
+    .ht-intro { background: #f0fbf6; }
+    .ht-intro .container { max-width: 1040px; }
+
+    /* Heritage cards grid */
+    .heritage-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 26px;
+    }
+    .heritage-card {
+      background: #fff;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 8px 22px rgba(15, 27, 45, 0.10);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      border-top: 6px solid #16a085;
+    }
+    .heritage-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 16px 34px rgba(15, 27, 45, 0.20);
+    }
+    .heritage-card img { width: 100%; height: 200px; object-fit: cover; display: block; }
+    .heritage-body { padding: 22px; }
+    .heritage-body h3 { margin-top: 0; color: #0f1b2d; font-size: 1.2rem; }
+    .heritage-body p { font-size: 0.98rem; margin-bottom: 0; }
+
+    @media (max-width: 900px) { .heritage-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 560px) { .heritage-grid { grid-template-columns: 1fr; } .ht-hero h1 { font-size: 2.2rem; } }
+  </style>
+</head>
+
+<body>
+  <!-- ===== Header / Navigation ===== -->
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">Durjoy<span>.</span></a>
+      <nav class="navbar">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="hometown.html" class="nav-link">Home Town</a>
+        <a href="activity.html" class="nav-link">Activity</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== Colourful hero ===== -->
+  <section class="ht-hero">
+    <h1>TANGAIL</h1>
+    <p>
+      My home town - a historic city in central Bangladesh on the bank of the
+      Louhajang River, famous for its handloom sarees, sweets, and beautiful
+      landmarks.
+    </p>
+    <a class="btn-map" href="https://www.google.com/maps/place/Tangail" target="_blank">
+      View Tangail on Google Maps
+    </a>
+  </section>
+
+  <!-- ===== About / history ===== -->
+  <section class="section ht-intro">
+    <div class="container">
+      <h2 class="section-title">About Tangail</h2>
+      <p>
+        Tangail is a city and district in central Bangladesh, sitting on the bank
+        of the <strong>Louhajang River</strong>, about 98&nbsp;km north-west of the
+        capital, Dhaka. It was once part of greater Mymensingh, and
+        <strong>Tangail District was officially established in 1969</strong>. Since
+        the early 19th century it has been an important local business centre,
+        thanks to its fertile land near the river.
+      </p>
+      <p>
+        The people of Tangail are warm, friendly, and proud of their rich
+        traditions. The area is also known for its beautiful
+        <strong>scenery</strong> - wide green rice fields, calm rivers, and the
+        nearby <strong>Madhupur Forest</strong>. Its <strong>culture</strong> is
+        famous for the handloom Tangail saree, and its <strong>food</strong> is
+        loved for the Porabari chamcham sweet. You can read more on
+        <a href="https://en.wikipedia.org/wiki/Tangail" target="_blank">Wikipedia</a>.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== Heritage cards ===== -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Famous Places &amp; Heritage of Tangail</h2>
+      <div class="heritage-grid">
+
+        <!-- Saree (image is clickable to an external site) -->
+        <div class="heritage-card" style="border-top-color: #e63946;">
+          <a href="https://en.wikipedia.org/wiki/Tangail_Sari" target="_blank">
+            <img src="images/tangail_saree.jpg" alt="Tangail handloom saree - click to learn more" />
+          </a>
+          <div class="heritage-body">
+            <h3>Tangail Saree</h3>
+            <p>
+              A century-old, hand-woven saree that takes its name from Tangail
+              itself. It was declared a <strong>Geographical Indication (GI)</strong>
+              product of Bangladesh in 2024 and is celebrated as part of the
+              country's traditional weaving heritage. (Click the picture to learn
+              more.)
+            </p>
+          </div>
+        </div>
+
+        <!-- Chamcham -->
+        <div class="heritage-card" style="border-top-color: #f4a261;">
+          <a href="https://en.wikipedia.org/wiki/Chomchom" target="_blank">
+            <img src="images/tangail_sweet.jpg" alt="Porabari Chamcham, Tangail's famous sweet" />
+          </a>
+          <div class="heritage-body">
+            <h3>Porabari Chamcham</h3>
+            <p>
+              Tangail's most famous sweet. The oval, golden-brown
+              <strong>Porabari chamcham</strong> dates back to the mid-19th century.
+              Made from chhena and coated with mawa, its special taste is said to
+              come from the water of Porabari.
+            </p>
+          </div>
+        </div>
+
+        <!-- Mahera Zamindar Bari -->
+        <div class="heritage-card" style="border-top-color: #2a9d8f;">
+          <a href="https://bn.wikipedia.org/wiki/%E0%A6%AE%E0%A6%B9%E0%A7%87%E0%A6%B0%E0%A6%BE_%E0%A6%9C%E0%A6%AE%E0%A6%BF%E0%A6%A6%E0%A6%BE%E0%A6%B0_%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF" target="_blank">
+            <img src="images/tangail_place.jpg" alt="Mahera Zamindar Bari, a historic palace" />
+          </a>
+          <div class="heritage-body">
+            <h3>Mahera Zamindar Bari</h3>
+            <p>
+              A beautiful historic palace in Mirzapur, Tangail, built before the
+              1890s by the Saha family in a style inspired by
+              <strong>Cordova, Spain</strong>. It carries memories of the 1971
+              Liberation War and later became a police training centre.
+            </p>
+          </div>
+        </div>
+
+        <!-- Jamuna Setu -->
+        <div class="heritage-card" style="border-top-color: #457b9d;">
+          <a href="https://bn.wikipedia.org/wiki/%E0%A6%AF%E0%A6%AE%E0%A7%81%E0%A6%A8%E0%A6%BE_%E0%A6%B8%E0%A7%87%E0%A6%A4%E0%A7%81" target="_blank">
+            <img src="images/tangail_setu.jpg" alt="Bangabandhu Bridge (Jamuna Setu)" />
+          </a>
+          <div class="heritage-body">
+            <h3>Jamuna Setu (Bangabandhu Bridge)</h3>
+            <p>
+              A <strong>4.8&nbsp;km</strong> road-and-rail bridge over the mighty
+              Jamuna River and one of the longest bridges in Bangladesh. It connects
+              the east and west of the country and was first known as the
+              Bangabandhu Bridge.
+            </p>
+          </div>
+        </div>
+
+        <!-- 201 Dome Mosque -->
+        <div class="heritage-card" style="border-top-color: #e9c46a;">
+          <a href="https://en.wikipedia.org/wiki/201_Dome_Mosque" target="_blank">
+            <img src="images/tangail_mosque.jpg" alt="201 Dome Mosque in South Pathalia, Tangail" />
+          </a>
+          <div class="heritage-body">
+            <h3>201 Dome Mosque</h3>
+            <p>
+              A stunning modern mosque in South Pathalia, completed in
+              <strong>2019</strong>. Its central dome is surrounded by 200 smaller
+              domes (201 in total), and its tall minaret is said to be the
+              <strong>tallest concrete minaret in the world</strong>. The entire
+              Qur'an is inscribed on its western wall.
+            </p>
+          </div>
+        </div>
+
+        <!-- MBSTU University -->
+        <div class="heritage-card" style="border-top-color: #6a4c93;">
+          <a href="https://en.wikipedia.org/wiki/Mawlana_Bhashani_Science_and_Technology_University" target="_blank">
+            <img src="images/tangail_university.jpg" alt="Mawlana Bhashani Science and Technology University main gate" />
+          </a>
+          <div class="heritage-body">
+            <h3>Mawlana Bhashani Science &amp; Technology University</h3>
+            <p>
+              One of Bangladesh's oldest public universities, located at Santosh in
+              Tangail. Named after the leader <strong>Mawlana Abdul Hamid Khan
+              Bhashani</strong>, it specialises in science and technology and is a
+              respected research university where English is the medium of
+              instruction.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Rich multi-column footer ===== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h4>Durjoy Sanyal</h4>
+        <p>
+          IT student at UTS and aspiring cyber security white-hat. Football fan,
+          eFootball gamer, and proud of my home town Tangail.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="hometown.html">Home Town</a></li>
+          <li><a href="activity.html">Activity</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li>
+            <a href="mailto:Durjoy.Sanyal@student.uts.edu.au"
+              >Durjoy.Sanyal@student.uts.edu.au</a
+            >
+          </li>
+          <li>Student ID: 14800407</li>
+          <li>From: Tangail, Bangladesh</li>
+          <li>Study: UTS, Sydney, Australia</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Follow Me</h4>
+        <ul>
+          <li><a href="https://www.facebook.com/share/1Jc78CWsHu/" target="_blank">Facebook</a></li>
+          <li><a href="#" target="_blank">LinkedIn</a></li>
+          <li><a href="#" target="_blank">GitHub</a></li>
+          <li><a href="#" target="_blank">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p style="margin: 0;">&copy; 2026 Durjoy Sanyal. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
